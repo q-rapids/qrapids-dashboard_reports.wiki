@@ -38,10 +38,22 @@ In both cases, first the base report will be created which contains only a singl
 
      When a text is specified with $F{field} it means that the value is taken of the specific field of the data source, for exemple $F{name}. By the other side when a text is specified with $P{field} it means that the value is taken from parameter field that must be defined or passed previouslly.
 
+    If th report is added as a subreport, it is important to specify its data source, which will be each subsection of the general JSON that was created in the first step, as follows: `((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("metrics")`.
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/48628943/85136781-6deb2700-b240-11ea-88e9-979501ff9512.png" width="45%" height="45%">   <img src="https://user-images.githubusercontent.com/48628943/85136782-6f1c5400-b240-11ea-89f0-74d4e28b532a.png" width="45%" height="45%">
 </p>
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/48628943/85141036-70507f80-b246-11ea-98fd-be25316a00db.png" width="45%" height="45%">   <img src="https://user-images.githubusercontent.com/48628943/85140915-44cd9500-b246-11ea-8b4d-4eae9bf75fc9.png" width="45%" height="45%">
+</p>
 
+* **Step 4**. Jaspersoft Studio has a feature called "Report Books", which allows you to add cover, index and back cover to reports. 
 
+     New Report Book will be created to make the general metrics report and the base report created earlier will be added to the _Content_ section.
 
+![metrics_report_book](https://user-images.githubusercontent.com/48628943/85138823-c2dc6c80-b243-11ea-834c-18ba27e62142.png)
+
+![factors_report_book](https://user-images.githubusercontent.com/48628943/85140169-2ca94600-b245-11ea-9758-2f1d41ebb4bb.png)
+
+* **Step 5**. Finally, just change the cover and index. In order for the index to automatically show where each factor is, a bookmark will be added to the base factor report below the name field.
